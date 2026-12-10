@@ -1,0 +1,14 @@
+streamlit
+groq
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+langchain
+langchain-core
+langchain-groq
+mcp<2
+httpx
+beautifulsoup4
+icalendar
+pytest
